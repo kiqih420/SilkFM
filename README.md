@@ -13,9 +13,9 @@
 
 ## 界面预览
 
-<p align="center">
-  <img src="assets/lyrics.jpg" width="85%" alt="SilkFM 沉浸式歌词页" />
-</p>
+| 漫游主页（雅致红白） | 沉浸式双语歌词页 |
+| :---: | :---: |
+| ![SilkFM 漫游主页](assets/home.jpg) | ![SilkFM 沉浸式歌词页](assets/lyrics.jpg) |
 
 ---
 
