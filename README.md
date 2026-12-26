@@ -11,6 +11,14 @@
 
 ---
 
+## 界面预览
+
+<p align="center">
+  <img src="assets/lyrics.jpg" width="85%" alt="SilkFM 沉浸式歌词页" />
+</p>
+
+---
+
 ## 有什么功能
 
 - **网易云登录**：App 扫码登录 & Cookie（`MUSIC_U`）登录，会话保存在本机，重启自动保持登录，显示头像与 VIP 标识
